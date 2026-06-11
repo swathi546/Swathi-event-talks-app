@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 0.9em;
+}
+
+main {
+    padding: 20px;
+    max-width: 960px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.search-container {
+    margin-bottom: 20px;
+}
+
+#category-search {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+#schedule-container {
+    display: grid;
+    gap: 15px;
+}
+
+.talk-card, .lunch-break {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease-in-out;
+}
+
+.talk-card:hover {
+    transform: translateY(-3px);
+}
+
+.talk-time {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.talk-title {
+    font-size: 1.4em;
+    color: #0056b3;
+    margin-top: 0;
+    margin-bottom: 10px;
+    cursor: pointer; /* Indicate clickable for description toggle */
+}
+
+.talk-speakers {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.talk-categories {
+    font-size: 0.85em;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.talk-categories span {
+    background-color: #e9f5ff;
+    border-radius: 4px;
+    padding: 3px 8px;
+    margin-right: 5px;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.talk-description {
+    font-size: 0.95em;
+    color: #444;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+    margin-top: 10px;
+    display: none; /* Hidden by default */
+}
+
+.talk-description.expanded {
+    display: block; /* Show when expanded */
+}
+
+.lunch-break {
+    background-color: #f0f8ff; /* Light blue for lunch */
+    border-color: #a7d9f8;
+    text-align: center;
+    font-weight: bold;
+    color: #0056b3;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    color: #666;
+    font-size: 0.85em;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    main {
+        padding: 15px;
+        margin: 10px auto;
+    }
+
+    .talk-title {
+        font-size: 1.2em;
+    }
+}
